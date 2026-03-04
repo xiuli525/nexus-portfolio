@@ -1,0 +1,32 @@
+export const skills = {
+  frontend: [
+    "React",
+    "Next.js",
+    "TypeScript",
+    "Tailwind CSS",
+    "Framer Motion",
+    "Zustand",
+    "Vue.js",
+    "Svelte",
+  ],
+  backend: [
+    "Node.js",
+    "NestJS",
+    "Go",
+    "Rust",
+    "PostgreSQL",
+    "Redis",
+    "Docker",
+    "Kubernetes",
+  ],
+  tools: [
+    "Git",
+    "GitHub Actions",
+    "AWS",
+    "GCP",
+    "Linux",
+    "Vite",
+    "Turborepo",
+    "Figma",
+  ],
+};
